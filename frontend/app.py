@@ -67,3 +67,4 @@ if uploaded_file is not None:
                 st.write("No common keywords found.")
         else:
             st.info("Paste a Job Description to calculate the score.")
+            
